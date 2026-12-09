@@ -13,6 +13,6 @@ if (mountboot.sequence.bootmenu == 1) {
   console.log("Use the Up or Down keys to select which entry is highlighted.");
   console.log("Press ENTER to boot the selected OS.");
 } else {
-  require("./bump/.kirk/.exec.js");
+  require("./.kirk/.exec.js");
   require("./.boot.js");
 }

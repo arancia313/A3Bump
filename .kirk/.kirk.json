@@ -2,7 +2,7 @@
   "name":"Kirk",
   "version":"1.00",
   "rc":{
-    "set-json":"../../set.json"
+    "set-json":"../set.json"
   },
   "targets":{
     "kirk-start":"Kirk Start."

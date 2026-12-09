@@ -23,7 +23,7 @@ if (!report == true) {
   const hostname = f.set.hostname;
   console.log("Hostname set to <" + hostname + ">.");
   console.log("Initializing root instances.");
-  require("./bump/root/.usrexec.js");
+  require("./root/.usrexec.js");
   require("./.sequence.js");
   require("./prompt.js");
   const mount  = require("./.hostname.json");
@@ -38,8 +38,6 @@ if (!report == true) {
     // To make sure starting stops here, you know what? We'll just relay the road to this target.
     console.log("Confirmed firmware " + mountver.version + ".");
     console.log("Currently running on Kirk kernel.");
-    console.log("Initializing default user instances.");
-    require(f.set.hostpath + "home/bump/.usrexec.js");
   } else {
     console.error("ERROR!!! " + mountver.version + " doesn't match the current filter.");
   };

@@ -35,19 +35,24 @@ if [ "$userInput" = yes ]; then
 	sudo mkdir -p $BUMPPATH
 	sudo chown -R $USER:$USER $BUMPPATH
 	echo "Copying source build directories.."
-	sudo cp -r ./bump/.kirk $BUMPPATH/.kirk
-	sudo cp -r ./bump/usr $BUMPPATH/usr
-	sudo cp -r ./bump/root $BUMPPATH/root
-	sudo cp -r ./bump/lib.usr-is-merged $BUMPPATH/lib.usr-is-merged
-	sudo cp -r ./bump/etc $BUMPPATH/etc
-	sudo cp -r ./bump/home $BUMPPATH/home
+	sudo cp -r ./.kirk $BUMPPATH/.kirk
+	sudo cp -r ./usr $BUMPPATH/usr
+	sudo cp -r ./root $BUMPPATH/root
+	sudo cp -r ./lib.usr-is-merged $BUMPPATH/lib.usr-is-merged
+	sudo cp -r ./etc $BUMPPATH/etc
+	sudo cp -r ./home $BUMPPATH/home
 	echo "Copying source build files.."
+	sudo cp ./set.json $BUMPPATH/set.json
 	sudo cp ./prompt.js $BUMPPATH/prompt.js
 	sudo cp ./.hostname.json $BUMPPATH/.hostname.json
+	sudo cp ./.version.json $BUMPPATH/.version.json
+	sudo cp ./package.json $BUMPPATH/package.json
+	sudo cp ./package-lock.json $BUMPPATH/package-lock.json
 	sudo cp ./.sequence.js $BUMPPATH/.sequence.js
 	echo "Copying boot files.."
 	sudo cp ./apci $BUMPPATH/apci
 	sudo cp ./.bootcode.js $BUMPPATH/.bootcode.js
+	sudo cp ./.boot.js $BUMPPATH/.boot.js
 	echo "Removing base user.."
 	sudo rm -rf $BUMPPATH/home/bump
 	echo "Creating user $BUMPUSRNAME.."

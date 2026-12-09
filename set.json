@@ -4,7 +4,7 @@
   "baseRAMDISK":0,  
   "set": {
     "hostname":"DESKTOP",
-    "hostpath":"./bump/"
+    "hostpath":"./"
   },
   "rc": {
     "boot":true
