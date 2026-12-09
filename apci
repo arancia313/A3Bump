@@ -1,5 +1,5 @@
 #!/usr/bin/bash
 read -p "Want to boot Bump? | " userInput
 if [ "$userInput" = yes ]; then
- node ./.bootcode.js
+ node $BUMP/.bootcode.js
 fi

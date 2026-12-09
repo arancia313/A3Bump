@@ -41,6 +41,6 @@ Now follow the instructions on-screen and install Bump.
 After installing Bump, you can add those lines right here on your .bashrc:
 ```sh
 export BUMP=/replace-this-path-with-your-bump-installation-path
-export PATH=$PATH:$BUMP/ 
+export PATH="$PATH:$BUMP" 
 ```
 At this point you can boot up Bump every single time you want, you can do it everywhere.
