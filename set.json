@@ -1,0 +1,16 @@
+{
+  "default":0,
+  "timeout":0,
+  "baseRAMDISK":0,  
+  "set": {
+    "hostname":"DESKTOP",
+    "hostpath":"./bump/"
+  },
+  "rc": {
+    "boot":true
+  },
+  "sequence": {
+    "default":0,
+    "bootmenu":0
+  }
+}
