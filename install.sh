@@ -63,6 +63,8 @@ if [ "$userInput" = yes ]; then
 	$BUMPPATH/root/.usrexec.js
 	echo "Giving $USER owner permissions."
 	sudo chown -R $USER:$USER $BUMPPATH
+	echo "Installing Kirk on /home/$BUMPUSRNAME for $BUMPUSRNAME platform."
+	echo '{"kirk":1,"host":"bump","kirkpath":"$BUMP/.kirk"}' > $BUMPPATH/home/$BUMPUSRNAME/prone.json
 	echo "All done!"
 	echo "Try out the Bump start on $BUMPPATH?"
 	read -p "Try out?! | " confirmthing

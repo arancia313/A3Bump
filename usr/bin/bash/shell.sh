@@ -2,7 +2,7 @@
 read -p "Login: " login
 export LOGIN="$login"
 if [ $LOGIN = root ]; then
-$BUMP/root/.usrexec.js
+./root/.usrexec.js
 while true; do
 read -p "$LOGIN@BUMP-SERVICE:# " userInput
   if [ "$userInput" = clear ]; then
@@ -13,8 +13,11 @@ read -p "$LOGIN@BUMP-SERVICE:# " userInput
     nano ../../../set.json
     cd ../../..
   fi
+  if [ "$userInput" = nano ]; then
+    nano
+  fi
   if [ "$userInput" = kirk-install ]; then
-    bash ../kirk-install/kirk-install.sh
+    bash ./usr/bin/bash/kirk-install.sh
   fi
   if [ "$userInput" = restart ]; then 
     bash ./.bootcode.sh
@@ -25,7 +28,7 @@ read -p "$LOGIN@BUMP-SERVICE:# " userInput
   fi
 done
 else
-$BUMP/home/$LOGIN/.usrexec.js
+./home/$LOGIN/.usrexec.js
 while true; do
   read -p "$LOGIN@BUMP-SERVICE:$ " userInput
   if [ "$userInput" = clear ]; then
@@ -36,11 +39,14 @@ while true; do
     nano ../../../set.json
     cd ../../..
   fi
-  if [ "$userInput" = cd $cd ]; then
-    cd "$cd"
+  if [ "$userInput" = nano ]; then
+    nano
   fi
-  if [ "$userInput" = nano $nano ]; then
-    nano $nano
+  if [ "$userInput" = kirk-install ]; then
+    bash ./usr/bin/bash/kirk-install.sh
+  fi
+  if [ "$userInput" = restart ]; then 
+    bash ./.bootcode.sh
   fi
   if [ "$userInput" = exit ]; then 
     echo "Exiting.."
