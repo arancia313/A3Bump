@@ -35,6 +35,7 @@ if [ "$userInput" = yes ]; then
 	sudo cp -r ./lib.usr-is-merged $BUMPPATH/lib.usr-is-merged
 	sudo cp -r ./etc $BUMPPATH/etc
 	sudo cp -r ./home $BUMPPATH/home
+	sudo cp -r ./workspaces $BUMPPATH/workspaces
 	echo "Copying source build files.."
 	sudo cp ./set.json $BUMPPATH/set.json
 	sudo cp ./prompt.js $BUMPPATH/prompt.js
@@ -47,12 +48,17 @@ if [ "$userInput" = yes ]; then
 	sudo cp ./apci $BUMPPATH/apci
 	sudo cp ./.bootcode.js $BUMPPATH/.bootcode.js
 	sudo cp ./.boot.js $BUMPPATH/.boot.js
+	sudo cp ./.bootcode.sh $BUMPPATH/.bootcode.sh
 	echo "Removing base user.."
 	sudo rm -rf $BUMPPATH/home/bump
 	echo "Creating user $BUMPUSRNAME.."
 	sudo mkdir -p $BUMPPATH/home/$BUMPUSRNAME
 	sudo cp -r $BUMPPATH/etc/skel/. /$BUMPPATH/home/$BUMPUSRNAME/.
 	sudo mkdir -p $BUMPPATH/home/$BUMPUSRNAME/Desktop
+	echo "Copying user $BUMPUSRNAME and linux user $USER from /home to /workspaces.."
+	sudo mkdir -p $BUMPPATH/workspaces/linux-usr
+	sudo cp -r /home/$USER $BUMPPATH/workspaces/linux-usr/$USER
+	sudo cp -r $BUMPPATH/home/$BUMPUSRNAME $BUMPPATH/workspaces/$BUMPUSRNAME
 	echo "Testing root instances.."
 	$BUMPPATH/root/.usrexec.js
 	echo "Giving $USER owner permissions."
