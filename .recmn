@@ -1,0 +1,7 @@
+#!/usr/bin/bash
+dialog \
+	--title "Bump Recovery menu" \
+	--backtitle "(C) Arancia 3 Technologies inc." \
+	--msgbox "Welcome to the Recovery menu." 10 80 \
+	--backtitle "thing" \
+	--programbox "thing" 10 80
