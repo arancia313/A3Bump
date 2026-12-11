@@ -29,13 +29,13 @@ if [ "$userInput" = yes ]; then
 	sudo mkdir -p $BUMPPATH
 	sudo chown -R $USER:$USER $BUMPPATH
 	echo "Copying source build directories.."
-	sudo cp -r ./.kirk $BUMPPATH/.kirk
-	sudo cp -r ./usr $BUMPPATH/usr
-	sudo cp -r ./root $BUMPPATH/root
-	sudo cp -r ./lib.usr-is-merged $BUMPPATH/lib.usr-is-merged
-	sudo cp -r ./etc $BUMPPATH/etc
-	sudo cp -r ./home $BUMPPATH/home
-	sudo cp -r ./workspaces $BUMPPATH/workspaces
+	sudo cp -r ./.kirk/. $BUMPPATH/.kirk
+	sudo cp -r ./usr/. $BUMPPATH/usr
+	sudo cp -r ./root/. $BUMPPATH/root
+	sudo cp -r ./lib.usr-is-merged/. $BUMPPATH/lib.usr-is-merged
+	sudo cp -r ./etc/. $BUMPPATH/etc
+	sudo cp -r ./home/. $BUMPPATH/home
+	sudo cp -r ./workspaces/. $BUMPPATH/workspaces
 	echo "Copying source build files.."
 	sudo cp ./set.json $BUMPPATH/set.json
 	sudo cp ./prompt.js $BUMPPATH/prompt.js

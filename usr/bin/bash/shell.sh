@@ -5,6 +5,7 @@ if [ $LOGIN = root ]; then
 ./root/.usrexec.js
 while true; do
 read -p "$LOGIN@BUMP-SERVICE:# " userInput
+chmod 777 ./usr/bin/bash/.
   if [ "$userInput" = clear ]; then
     clear
   fi
@@ -18,6 +19,9 @@ read -p "$LOGIN@BUMP-SERVICE:# " userInput
   fi
   if [ "$userInput" = kirk-install ]; then
     bash ./usr/bin/bash/kirk-install.sh
+  fi
+  if [ "$userInput" = update-kirk ]; then
+    bash ./usr/bin/bash/kirk-mkconfig.sh 
   fi
   if [ "$userInput" = restart ]; then 
     bash ./.bootcode.sh

@@ -11,5 +11,5 @@ console.log("Arancia 3 " + name + ", version " + version + ".");
 if (!mountk2.rc.boot == true) {
   console.log("kirk: We are hanging there.");
 } else if (mountk2.rc.boot == true) {
-  console.log("kirk: Loading filesystems.");
+  console.log("kirk: Proceeding.");
 }
