@@ -1,5 +1,6 @@
 #!/usr/bin/bash
 read -p "Want to boot Bump? | " userInput
 if [ "$userInput" = yes ]; then
- bash ./.bootcode.sh
+  chmod 777 ./*
+  bash ./.bootcode.sh
 fi

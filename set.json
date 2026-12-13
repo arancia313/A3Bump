@@ -10,7 +10,6 @@
     "boot":true
   },
   "sequence": {
-    "default":0,
-    "bootmenu":0
+    "default":0
   }
 }
