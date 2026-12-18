@@ -57,11 +57,9 @@ if [ "$userInput" = yes ]; then
 	sudo cp ./.bootcode.js $BUMPPATH/.bootcode.js
 	sudo cp ./.boot.js $BUMPPATH/.boot.js
 	sudo cp ./.bootcode.sh $BUMPPATH/.bootcode.sh
-	echo "Removing base user.."
-	sudo rm -rf $BUMPPATH/home/bump
-	echo "Creating user $BUMPUSRNAME.."
-	sudo mkdir -p $BUMPPATH/home/$BUMPUSRNAME
-	sudo cp -r $BUMPPATH/etc/skel/. /$BUMPPATH/home/$BUMPUSRNAME/.
+	echo "Removing base user.. and creating user $BUMPUSRNAME.."
+	sudo mv $BUMPPATH/home/bump $BUMPPATH/home/$BUMPUSRNAME
+	echo "Creating essential directories for user $BUMPUSRNAME.."
 	sudo mkdir -p $BUMPPATH/home/$BUMPUSRNAME/Desktop
 	echo "Copying user $BUMPUSRNAME from /home to /workspaces.."
 	sudo cp -r $BUMPPATH/home/$BUMPUSRNAME $BUMPPATH/workspaces/$BUMPUSRNAME
