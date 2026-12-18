@@ -1,6 +1,6 @@
 #!/usr/bin/bash
 clear
-echo "You are about to install Arancia 3 Bump in OEM mode. This will prepare the system for distribution to an end-user, providing them with an account setup wizard. If you do not wish to install in OEM mode, please consider using the normal install method."
+echo "You are about to install the OS in OEM mode. This will prepare the system for distribution to an end user, providing them with an account setup wizard. If you do not need this capability, please cancel and use the normal install method."
 read -p "Install? | " userInput
 if [ "$userInput" = yes ]; then
 	echo "Welcome to the Bump OEM installation."
