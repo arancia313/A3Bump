@@ -8,13 +8,15 @@ These are the requirements for running Bump:
 - You must have the **Nodejs** and **npm** packages installed, you can install Nodejs with `sudo apt install nodejs`, and npm with `sudo apt install npm`.
 - You must have a **Linux** system or **WSL,** this does not work on Windows, even if you have Nodejs installed on Windows.
 
+## Important things to keep in mind
+- On the bootcode, there's: `export BUMP='./'`. This parameter is a failsafe for setting up your Bump directory to ./. By executing `apci` on the terminal, you need to execute it on the root of the bump path where the bump files and the `/usr`, `/workspaces` and other directories are included, do NOT be in any other path or in the real linux `/`, otherwise Bump can't find its files. 
 ## How to install WSL
 If you have Windows, then you probably want to install **WSL.**
-Run this command rigt here (use the classic cmd):
+Run this command right here (use the classic cmd):
 ```cmd
 wsl --install
 ```
-For installing, for examble Ubuntu on WSL, you can run:
+For installing, for example Ubuntu on WSL, you can run:
 ```cmd
 wsl --install -d Ubuntu
 ```
@@ -43,4 +45,4 @@ After installing Bump, you can add those lines right here on your .bashrc:
 export BUMP=/replace-this-path-with-your-bump-installation-path
 export PATH="$PATH:$BUMP" 
 ```
-At this point you can boot up Bump every single time you want, you can do it everywhere.
+At this point you can boot up Bump every single time you want.

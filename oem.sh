@@ -33,16 +33,18 @@ if [ "$userInput" = yes ]; then
 	echo "Emptying $BUMPPATH.."
 	sudo rm -rf $BUMPPATH
 	sudo mkdir -p $BUMPPATH
+	echo "Giving $USER owner permissions for early file writing.."
 	sudo chown -R $USER:$USER $BUMPPATH
 	echo "Copying source build directories.."
-	sudo cp -r ./.kirk $BUMPPATH/.kirk
-	sudo cp -r ./usr $BUMPPATH/usr
-	sudo cp -r ./root $BUMPPATH/root
-	sudo cp -r ./lib.usr-is-merged $BUMPPATH/lib.usr-is-merged
-	sudo cp -r ./etc $BUMPPATH/etc
-	sudo cp -r ./home $BUMPPATH/home
-	sudo cp -r ./workspaces $BUMPPATH/workspaces
+	sudo cp -r ./.kirk/. $BUMPPATH/.kirk
+	sudo cp -r ./usr/. $BUMPPATH/usr
+	sudo cp -r ./root/. $BUMPPATH/root
+	sudo cp -r ./lib.usr-is-merged/. $BUMPPATH/lib.usr-is-merged
+	sudo cp -r ./etc/. $BUMPPATH/etc
+	sudo cp -r ./home/. $BUMPPATH/home
+	sudo cp -r ./workspaces/. $BUMPPATH/workspaces
 	echo "Copying source build files.."
+	sudo cp ./.dir.txt $BUMPPATH/.dir.txt
 	sudo cp ./set.json $BUMPPATH/set.json
 	sudo cp ./prompt.js $BUMPPATH/prompt.js
 	sudo cp ./.hostname.json $BUMPPATH/.hostname.json
@@ -67,6 +69,12 @@ if [ "$userInput" = yes ]; then
 	sudo cp -r $BUMPPATH/home/$BUMPUSRNAME $BUMPPATH/workspaces/$BUMPUSRNAME
 	echo "Testing root instances.."
 	$BUMPPATH/root/.usrexec.js
+	echo "Giving $USER owner permissions for early file writing.."
+	sudo chown -R $USER:$USER $BUMPPATH
+	echo "Writing files.."
+	sudo echo "You are operating on the Bump session." > $BUMPPATH/.dir.txt
+	echo "Installing Kirk on /home/$BUMPUSRNAME for $BUMPUSRNAME platform."
+	echo '{"kirk":1,"host":"bump","kirkpath":"$BUMP/.kirk"}' > $BUMPPATH/home/$BUMPUSRNAME/prone.json
 	echo "Writing OEM files.."
 	sudo echo $OEMBATCH > $BUMPPATH/.oem.txt
 	echo "Giving $USER owner permissions."

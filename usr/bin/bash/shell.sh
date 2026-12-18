@@ -27,6 +27,9 @@ chmod 777 ./usr/bin/bash/.
   if [ "$userInput" = update-kirk ]; then
     bash ./usr/bin/bash/kirk-mkconfig.sh 
   fi
+  if [ "$userInput" = sck ]; then
+    cat $BUMP/.dir.txt
+  fi
   if [ "$userInput" = restart ]; then 
     bash ./.bootcode.sh
   fi
@@ -44,14 +47,14 @@ while true; do
   fi
   if [ "$userInput" = settings ]; then
     cd ./usr/bin/bash
-    nano ../../../set.json
-    cd ../../..
+    nano $BUMP/set.json
+    cd $BUMP
   fi
   if [ "$userInput" = nano ]; then
     nano
   fi
-  if [ "$userInput" = kirk-install ]; then
-    bash ./usr/bin/bash/kirk-install.sh
+  if [ "$userInput" = sck ]; then
+    cat $BUMP/.dir.txt
   fi
   if [ "$userInput" = restart ]; then 
     bash ./.bootcode.sh
