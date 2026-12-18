@@ -1,0 +1,4 @@
+#!/usr/bin/bash
+echo "Installing make for $HOSTNAME."
+sudo apt install make
+exec $BUMP/usr/bin/bash/shell.sh

@@ -33,6 +33,9 @@ chmod 777 ./usr/bin/bash/.
   if [ "$userInput" = restart ]; then 
     bash ./.bootcode.sh
   fi
+  if [ "$userInput" = install-release ]; then
+    exec ./usr/bin/bash/installRELEASE.sh
+  fi
   if [ "$userInput" = exit ]; then 
     echo "Exiting.."
     break

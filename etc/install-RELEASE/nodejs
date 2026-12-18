@@ -1,0 +1,4 @@
+#!/usr/bin/bash
+echo "Installing nodejs for $HOSTNAME."
+sudo apt install nodejs
+exec $BUMP/usr/bin/bash/shell.sh

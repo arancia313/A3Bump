@@ -1,0 +1,4 @@
+#!/usr/bin/bash
+echo "Installing grub2 for $HOSTNAME."
+sudo apt install grub2
+exec $BUMP/usr/bin/bash/shell.sh

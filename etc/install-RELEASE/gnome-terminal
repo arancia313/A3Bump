@@ -1,0 +1,4 @@
+#!/usr/bin/bash
+echo "Installing gnome-terminal for $HOSTNAME."
+sudo apt install gnome-terminal
+exec $BUMP/usr/bin/bash/shell.sh
