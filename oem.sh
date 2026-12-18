@@ -63,9 +63,7 @@ if [ "$userInput" = yes ]; then
 	sudo mkdir -p $BUMPPATH/home/$BUMPUSRNAME
 	sudo cp -r $BUMPPATH/etc/skel/. /$BUMPPATH/home/$BUMPUSRNAME/.
 	sudo mkdir -p $BUMPPATH/home/$BUMPUSRNAME/Desktop
-	echo "Copying user $BUMPUSRNAME and linux user $USER from /home to /workspaces.."
-	sudo mkdir -p $BUMPPATH/workspaces/linux-usr
-	sudo cp -r /home/$USER $BUMPPATH/workspaces/linux-usr/$USER
+	echo "Copying user $BUMPUSRNAME from /home to /workspaces.."
 	sudo cp -r $BUMPPATH/home/$BUMPUSRNAME $BUMPPATH/workspaces/$BUMPUSRNAME
 	echo "Testing root instances.."
 	$BUMPPATH/root/.usrexec.js
