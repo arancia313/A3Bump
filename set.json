@@ -1,9 +1,9 @@
 {
   "default":0,
   "timeout":0,
-  "baseRAMDISK":0,  
+  "baseRAMDISK":0,
   "set": {
-    "hostname":"DESKTOP",
+    "hostname":"bump",
     "hostpath":"./"
   },
   "rc": {

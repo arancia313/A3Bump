@@ -2,9 +2,13 @@
 read -p "Login: " login
 export LOGIN="$login"
 if [ $LOGIN = root ]; then
-./root/.usrexec.js
+# Execute scripts for root user.
+  chmod 777 ./root/
+  node ./root/.usrexec.js
+  source ./root/.bashrc
+# Separator.
 while true; do
-read -p "$LOGIN@BUMP-SERVICE:# " userInput
+read -p "$LOGIN@$HOSTNAME:# " userInput
 chmod 777 ./usr/bin/bash/.
   if [ "$userInput" = clear ]; then
     clear
@@ -32,9 +36,9 @@ chmod 777 ./usr/bin/bash/.
   fi
 done
 else
-./home/$LOGIN/.usrexec.js
+node ./home/$LOGIN/.usrexec.js
 while true; do
-  read -p "$LOGIN@BUMP-SERVICE:$ " userInput
+  read -p "$LOGIN@$HOSTNAME:$ " userInput
   if [ "$userInput" = clear ]; then
     clear
   fi
