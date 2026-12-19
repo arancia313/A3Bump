@@ -1,0 +1,4 @@
+#!/usr/bin/bash
+echo "Installing all upgrades for $HOSTNAME."
+sudo apt full-upgrade -y
+exec $BUMP/usr/bin/bash/shell.sh
