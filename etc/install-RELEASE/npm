@@ -1,4 +1,4 @@
 #!/usr/bin/bash
 echo "Installing npm for $HOSTNAME."
-sudo apt install npm
+sudo apt install -y npm
 exec $BUMP/usr/bin/bash/shell.sh
