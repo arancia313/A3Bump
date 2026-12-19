@@ -36,13 +36,31 @@ if [ "$userInput" = yes ]; then
 	echo "Giving $USER owner permissions for early file writing.."
 	sudo chown -R $USER:$USER $BUMPPATH
 	echo "Copying source build directories.."
+	# Classic Unix directories.
 	sudo cp -r ./.kirk/. $BUMPPATH/.kirk
-	sudo cp -r ./usr/. $BUMPPATH/usr
-	sudo cp -r ./root/. $BUMPPATH/root
-	sudo cp -r ./lib.usr-is-merged/. $BUMPPATH/lib.usr-is-merged
+	sudo cp -r ./bin/. $BUMPPATH/bin
+	sudo cp -r ./boot/. $BUMPPATH/boot
+	sudo cp -r ./dev/. $BUMPPATH/dev
 	sudo cp -r ./etc/. $BUMPPATH/etc
 	sudo cp -r ./home/. $BUMPPATH/home
+	sudo cp -r ./lib/. $BUMPPATH/lib
+	sudo cp -r ./lib64/. $BUMPPATH/lib64
+	sudo cp -r ./lost+found/. $BUMPPATH/lost+found
+	sudo cp -r ./media/. $BUMPPATH/media
+	sudo cp -r ./mnt/. $BUMPPATH/mnt
+	sudo cp -r ./opt/. $BUMPPATH/opt
+	sudo cp -r ./proc/. $BUMPPATH/proc
+	sudo cp -r ./root/. $BUMPPATH/root
+	sudo cp -r ./run/. $BUMPPATH/run
+	sudo cp -r ./sbin/. $BUMPPATH/sbin
+	sudo cp -r ./snap/. $BUMPPATH/snap
+	sudo cp -r ./srv/. $BUMPPATH/srv
+	sudo cp -r ./sys/. $BUMPPATH/sys
+	sudo cp -r ./tmp/. $BUMPPATH/tmp
+	sudo cp -r ./usr/. $BUMPPATH/usr
+	sudo cp -r ./var/. $BUMPPATH/var
 	sudo cp -r ./workspaces/. $BUMPPATH/workspaces
+	# Separator.
 	echo "Copying source build files.."
 	sudo cp ./.dir.txt $BUMPPATH/.dir.txt
 	sudo cp ./set.json $BUMPPATH/set.json
