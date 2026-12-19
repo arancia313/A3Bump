@@ -27,6 +27,12 @@ chmod 777 ./usr/bin/bash/.
   if [ "$userInput" = update-kirk ]; then
     bash ./usr/bin/bash/kirk-mkconfig.sh 
   fi
+  if [ "$userInput" = adduser ]; then
+    read -p "What would you like to call this user?! > " nameuser
+    mkdir -p $BUMP/home/$nameuser
+    cp -r $BUMP/etc/skel/. $BUMP/home/$nameuser
+    echo "Created user $nameuser."
+  fi
   if [ "$userInput" = sck ]; then
     cat $BUMP/.dir.txt
   fi
