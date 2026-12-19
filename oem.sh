@@ -69,6 +69,7 @@ if [ "$userInput" = yes ]; then
 	sudo chown -R $USER:$USER $BUMPPATH
 	echo "Writing files.."
 	sudo echo "You are operating on the Bump session." > $BUMPPATH/.dir.txt
+        sudo echo "{\"name\":\"$BUMPUSRNAME\",\"default\":0,\"timeout\":0}" > $BUMPPATH/home/$BUMPUSRNAME/.profile.json
 	echo "Installing Kirk on /home/$BUMPUSRNAME for $BUMPUSRNAME platform."
 	echo '{"kirk":1,"host":"bump","kirkpath":"$BUMP/.kirk"}' > $BUMPPATH/home/$BUMPUSRNAME/prone.json
 	echo "Writing OEM files.."
