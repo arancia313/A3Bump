@@ -1,4 +1,4 @@
 #!/usr/bin/bash
 echo "Installing build-essential bundle for $HOSTNAME."
-sudo apt install build-essential
+sudo apt install -y build-essential
 exec $BUMP/usr/bin/bash/shell.sh
