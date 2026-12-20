@@ -40,9 +40,66 @@ Run this command right here:
 Now follow the instructions on-screen and install Bump.
 
 ## Booting up Bump
-After installing Bump, you can add those lines right here on your .bashrc:
+Before doing this step, read the "Important things to keep in mind" section.
+Go on your Bump installation path with `cd` and execute:
 ```sh
-export BUMP=/replace-this-path-with-your-bump-installation-path
-export PATH="$PATH:$BUMP" 
+./apci
 ```
-At this point you can boot up Bump every single time you want.
+There will be a confirm on the prompt. Type strictly `yes` on the prompt, and `apci` will start the bootcode, wich will boot the kernel (`kirk`) and Bump.
+
+## Bump's behaviour
+### What happens when you boot up Bump?
+When you boot up Bump, it will type a bunch of logs on the prompt:
+
+`Logs captured from my prompt`
+
+```text
+Want to boot Bump? | yes
+Set the BUMP Target to ./.
+Starting bootcode.
+------------------
+Reached kirk-start target: Kirk Start.
+Started Bump with kirk value: 1111
+Arancia 3 Kirk, version 1.00.
+kirk: Proceeding.
+Boot is true.
+-
+Loading initial RAMDISK.
+RAMDISK is charged to 100.
+Hostname set to <bump>.
+Initializing root instances.
+root, Welcome to Arancia 3 Bump.
+Starting...
+Confirmed Hostname <bump>.
+Confirmed firmware 1.00.
+Currently running on Kirk kernel.
+Initiating /.
+Started /bin service.
+Started /boot service.
+Started /dev service.
+Started /etc service.
+Started /home service.
+Started /lib service.
+Started /lib64 service.
+Started LOST AND FOUND service.
+Started /media service.
+Started /mnt service.
+Started /opt service.
+Started /proc service.
+Started /root service.
+Started /run service.
+Started /sbin service.
+Started /snap service.
+Started /srv service.
+Started /sys service.
+Started /tmp service.
+Started /usr service.
+Started /var service.
+Started /workspaces service.
+-
+Login: bump  
+bump, Welcome to Arancia 3 Bump.
+bump@bump:$ 
+```
+
+**NOTE:**  The `bump@bump:$` prompt has a fake hostname that Bump uses. The prompt, instead of showing `bump@bump:$`, it will show `bump@YOURHOSTNAME:$`. It shows `bump` + `@` + `$HOSTNAME`. The `$HOSTNAME` variable is your machine's hostname, so the prompt will show your user, plus the `@`, plus your actual machine's hostname.

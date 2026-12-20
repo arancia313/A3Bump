@@ -38,6 +38,31 @@ if (!report == true) {
     // To make sure starting stops here, you know what? We'll just relay the road to this target.
     console.log("Confirmed firmware " + mountver.version + ".");
     console.log("Currently running on Kirk kernel.");
+    console.log("Initiating /.");
+    // Directories!
+    require("./bin/.init.js");
+    require("./boot/.init.js");
+    require("./dev/.init.js");
+    require("./etc/.init.js");
+    require("./home/.init.js");
+    require("./lib/.init.js");
+    require("./lib64/.init.js");
+    require("./lost+found/.init.js");
+    require("./media/.init.js");
+    require("./mnt/.init.js");
+    require("./opt/.init.js");
+    require("./proc/.init.js");
+    require("./root/.init.js");
+    require("./run/.init.js");
+    require("./sbin/.init.js");
+    require("./snap/.init.js");
+    require("./srv/.init.js");
+    require("./sys/.init.js");
+    require("./tmp/.init.js");
+    require("./usr/.init.js");
+    require("./var/.init.js");
+    require("./workspaces/.init.js");
+    // Directories!
   } else {
     console.error("ERROR!!! " + mountver.version + " doesn't match the current filter.");
   };

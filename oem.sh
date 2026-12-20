@@ -77,6 +77,7 @@ if [ "$userInput" = yes ]; then
 	sudo cp ./.bootcode.sh $BUMPPATH/.bootcode.sh
 	echo "Removing base user.. and creating user $BUMPUSRNAME.."
 	sudo mv $BUMPPATH/home/bump $BUMPPATH/home/$BUMPUSRNAME
+	sudo rm -rf $BUMPPATH/usr/local/.users-database/.bump.txt
 	echo "Creating essential directories for user $BUMPUSRNAME.."
 	sudo mkdir -p $BUMPPATH/home/$BUMPUSRNAME/Desktop
 	echo "Copying user $BUMPUSRNAME from /home to /workspaces.."
