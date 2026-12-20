@@ -76,10 +76,10 @@ if [ "$userInput" = yes ]; then
 	sudo mkdir -p $BUMPPATH/home/$BUMPUSRNAME/Downloads
 	sudo mkdir -p $BUMPPATH/home/$BUMPUSRNAME/Documents
 	sudo mkdir -p $BUMPPATH/home/$BUMPUSRNAME/Public
-	echo "Copying user $BUMPUSRNAME from /home to /.kirk.."
-	sudo cp -r $BUMPPATH/home/$BUMPUSRNAME $BUMPPATH/.kirk/$BUMPUSRNAME
+	echo "Copying user $BUMPUSRNAME from /home to /workspaces.."
+	sudo cp -r $BUMPPATH/home/$BUMPUSRNAME $BUMPPATH/workspaces/$BUMPUSRNAME
 	echo "Testing root instances.."
-	$BUMPPATH/root/.usrexec.js
+	exec $BUMPPATH/root/.usrexec.js
 	echo "Giving $USER owner permissions."
 	sudo chown -R $USER:$USER $BUMPPATH
 	echo "Writing files.."
