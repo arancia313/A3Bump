@@ -29,9 +29,11 @@ chmod 777 ./usr/bin/bash/.
   fi
   if [ "$userInput" = adduser ]; then
     read -p "What would you like to call this user?! > " nameuser
+    read -p "Choose an user ID > " usrid
     mkdir -p $BUMP/home/$nameuser
     cp -r $BUMP/etc/skel/. $BUMP/home/$nameuser
     echo "{\"name\":\"$nameuser\",\"default\":0,\"timeout\":0}" > $BUMP/home/$nameuser/.profile.json
+    echo "name: $nameuser, id: $usrid, group: $nameuser" > $BUMP/usr/local/.users-database/.$nameuser.txt
     echo "Created user $nameuser."
   fi
   if [ "$userInput" = sck ]; then

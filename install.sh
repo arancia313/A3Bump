@@ -18,6 +18,9 @@ if [ "$userInput" = yes ]; then
 	read -p "Username > " usrname
 	export BUMPUSRNAME="$usrname"
 	echo "The first user on this system will be $BUMPUSRNAME."
+	read -p "$BUMPUSRNAME user id > " usrid
+	export USRID="$usrid"
+	echo "User ID: $USRID."
 	# This will be the confirm.
 	echo "Do you want to continue with the installation?! This will make changes to YOUR DISK. DO NOT, AT ALL TIMES, CANCELL THE INSTALLATION, or else several data will be left. You will NOT be able to undo these changes. "
 	read -p "Continue? | " confirm
@@ -80,12 +83,13 @@ if [ "$userInput" = yes ]; then
 	echo "Copying user $BUMPUSRNAME from /home to /workspaces.."
 	sudo cp -r $BUMPPATH/home/$BUMPUSRNAME $BUMPPATH/workspaces/$BUMPUSRNAME
 	echo "Testing root instances.."
-	exec $BUMPPATH/root/.usrexec.js
+	$BUMPPATH/root/.usrexec.js
 	echo "Giving $USER owner permissions."
 	sudo chown -R $USER:$USER $BUMPPATH
 	echo "Writing files.."
 	sudo echo "You are operating on the Bump session." > $BUMPPATH/.dir.txt
 	sudo echo "{\"name\":\"$BUMPUSRNAME\",\"default\":0,\"timeout\":0}" > $BUMPPATH/home/$BUMPUSRNAME/.profile.json
+	echo "name: $BUMPUSRNAME, id: $USRID, group: $BUMPUSRNAME" > $BUMPPATH/usr/local/.users-database/.$BUMPUSRNAME.txt
 	echo "Installing Kirk on /home/$BUMPUSRNAME for $BUMPUSRNAME platform."
 	echo '{"kirk":1,"host":"bump","kirkpath":"$BUMP/.kirk"}' > $BUMPPATH/home/$BUMPUSRNAME/.prone.json
 	echo "All done!"
