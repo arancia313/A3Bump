@@ -1,15 +1,16 @@
 # Arancia 3 Bump
 A Lightweight, optional, and useful OS that  **embeds** in your **Linux distribution** or **WSL.**
 
-> NOTE: Bump is built for **WSL** and **Native Linux systems,** this does not work on macOS, Windows, or others.
+> NOTE: Bump is built for **WSL** and **Native Linux systems,** this does not work on macOS (It works with Windows).
 
 ## Requirements
 These are the requirements for running Bump:
 - You must have the **Nodejs** and **npm** packages installed, you can install Nodejs with `sudo apt install nodejs`, and npm with `sudo apt install npm`.
-- You must have a **Linux** system or **WSL,** this does not work on Windows, even if you have Nodejs installed on Windows.
+- You must have a **Linux** system or **WSL,** this does work on Windows, and even on older versions, like Windows 7. BUUUT, Linux is reccomended for doing Linux-based stuff (kirk-install and others), so expect some problems.
 
 ## Important things to keep in mind
 - On the bootcode, there's: `export BUMP='./'`. This parameter is a failsafe for setting up your Bump directory to ./. By executing `apci` on the terminal, you need to execute it on the root of the bump path where the bump files and the `/usr`, `/workspaces` and other directories are included, do NOT be in any other path or in the real linux `/`, otherwise Bump can't find its files. 
+- Bump is tested to run with WINDOWS 7, with the `NODE_SKIP_PLATFORM_CHECK` variable set to 1. You could bring an entire Linux-based distribution to install it on the Windows partition, but it may be difficult to install Bump with Windows (it uses `sudo`.)
 ## How to install WSL
 If you have Windows, then you probably want to install **WSL.**
 Run this command right here (use the classic cmd):
