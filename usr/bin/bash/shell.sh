@@ -18,6 +18,9 @@ chmod 777 ./usr/bin/bash/.
     nano ../../../set.json
     cd ../../..
   fi
+  if [ "$userInput" = whoami ]; then
+    ./bin/bash/$userInput
+  fi
   if [ "$userInput" = nano ]; then
     nano
   fi
@@ -64,6 +67,9 @@ while true; do
   fi
   if [ "$userInput" = nano ]; then
     nano
+  fi
+  if [ "$userInput" = whoami ]; then
+    ./bin/bash/$userInput
   fi
   if [ "$userInput" = sck ]; then
     cat $BUMP/.dir.txt

@@ -1,0 +1,7 @@
+#!/bin/bash
+echo "Making Bump image. This may use sudo, so insert your $USER's password if requested."
+sudo truncate -s 5500 $HOME/bmp.img
+sudo mkfs.ext4 $HOME/bmp.img -b 5500
+sudo mount -o loop $HOME/bmp.img ./mnt
+sudo cp -r ./* ./mnt/.
+sudo umount ./mnt
