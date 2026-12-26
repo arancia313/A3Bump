@@ -10,6 +10,9 @@ if [ $LOGIN = root ]; then
 while true; do
 read -p "$LOGIN@$HOSTNAME:# " userInput
 chmod 777 ./usr/bin/bash/.
+  if [ "$userInput" = echo ]; then
+    ./bin/bash/$userInput
+  fi
   if [ "$userInput" = clear ]; then
     clear
   fi
@@ -64,6 +67,9 @@ while true; do
     cd ./usr/bin/bash
     nano $BUMP/set.json
     cd $BUMP
+  fi
+  if [ "$userInput" = echo ]; then
+    ./bin/bash/$userInput
   fi
   if [ "$userInput" = nano ]; then
     nano
