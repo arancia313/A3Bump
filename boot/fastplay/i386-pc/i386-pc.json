@@ -1,0 +1,6 @@
+{
+  "typeipc":"i386-pc",
+  "schematic":"kirk-pc",
+  "schematic-services":"kirk-services-link",
+  "typecheck":"$typeipc"
+}

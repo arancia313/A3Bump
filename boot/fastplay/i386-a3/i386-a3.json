@@ -1,0 +1,6 @@
+{
+  "typeia3":"i386-a3",
+  "schematic":"kirk-pc",
+  "schematic-services":"kirk-services-link",
+  "typecheck":"$typeia3"
+}
