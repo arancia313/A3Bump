@@ -1,0 +1,6 @@
+{
+  "typexefi":"x86_64-efi",
+  "schematic":"kirk-pc",
+  "schematic-services":"kirk-services-link",
+  "typecheck":"$typexefi"
+}

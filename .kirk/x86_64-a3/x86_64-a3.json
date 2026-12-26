@@ -1,0 +1,6 @@
+{
+  "typexa3":"x86_64-a3",
+  "schematic":"kirk-pc",
+  "schematic-services":"kirk-services-link",
+  "typecheck":"$typexa3"
+}

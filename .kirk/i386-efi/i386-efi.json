@@ -1,0 +1,6 @@
+{
+  "typeiefi":"i386-efi",
+  "schematic":"kirk-pc",
+  "schematic-services":"kirk-services-link",
+  "typecheck":"$typeiefi"
+}

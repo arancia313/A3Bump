@@ -1,0 +1,7 @@
+#!/bin/sh
+clear
+dialog \
+  --backtitle "$LOGIN@$HOSTNAME" \
+  --title "$LOGIN executing on $USER" \
+  --yesno "Hi, $LOGIN! This is kirk-pc, a tool of the Kirk kernel that lets you manage configurations, kernel diffs, and more. Start?" 10 80 \
+  --msgbox "kirk-pc will be executed as root. It uses sudo operations, so insert your password if requested." 10 80
