@@ -52,3 +52,25 @@ There will be a confirm on the prompt. Type strictly `yes` on the prompt, and `a
 ### What happens when you boot up Bump?
 When you boot up Bump, it will log a bunch of CLI-based text.
 **NOTE:**  The `bump@bump:$` prompt has a fake hostname that Bump uses. The prompt, instead of showing `bump@bump:$`, it will show `bump@YOURHOSTNAME:$`. It shows `bump` + `@` + `$HOSTNAME`. The `$HOSTNAME` variable is your host machine's hostname, so the prompt will show your user, plus the `@`, plus your actual host machine's hostname.
+
+## Shells
+There are two shell modes. if:
+```sh
+export BASHMODE=1
+```
+Then, Bump will start a shell on **simple mode.** Instead, if:
+```sh
+export BASHMODE=0
+```
+Then, Bump will start a shell on **regular mode.**
+
+> **Regular mode** gives you many commands, it's easy to use and has root access. On the other hand, **simple mode** does not have root access and **only has essential commands.**
+
+You can add this variable to your `.bashrc`. If you don't have it assigned, you need to assign it **at least by hand on the terminal**, or else Bump can't initialize the shell and will give you `unary operator expected` or other errors.
+
+## Users
+You can add as many users as you want, by executing `./apci`, executing the terminal on normal mode, logging in as `root` and executing `adduser`. 
+
+>You can even log in with nonexistent users, node will give you an error `MODULE_NOT_FOUND`, but the shell runs anyway, bypassing node. Some **disadvantages** about this: the nonexistent user will have no data, will be unable to have a home directory and will be blocked from doing some operations. 
+
+If you login as a normal user, your shell will be `$`. If you login as root, your shell will be `#`.
