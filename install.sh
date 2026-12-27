@@ -64,14 +64,8 @@ if [ "$userInput" = yes ]; then
 	sudo cp ./prompt.js $BUMPPATH/prompt.js
 	sudo cp ./.hostname.json $BUMPPATH/.hostname.json
 	sudo cp ./.version.json $BUMPPATH/.version.json
-	sudo cp ./package.json $BUMPPATH/package.json
-	sudo cp ./package-lock.json $BUMPPATH/package-lock.json
-	sudo cp ./.sequence.js $BUMPPATH/.sequence.js
 	echo "Copying boot files.."
 	sudo cp ./apci $BUMPPATH/apci
-	sudo cp ./.bootcode.js $BUMPPATH/.bootcode.js
-	sudo cp ./.boot.js $BUMPPATH/.boot.js
-	sudo cp ./.bootcode.sh $BUMPPATH/.bootcode.sh
 	echo "Removing base user.. and creating user $BUMPUSRNAME.."
 	sudo mv $BUMPPATH/home/bump $BUMPPATH/home/$BUMPUSRNAME
 	sudo rm -rf $BUMPPATH/usr/local/.users-database/.bump.txt
@@ -96,7 +90,7 @@ if [ "$userInput" = yes ]; then
 	echo "Try out the Bump start on $BUMPPATH?"
 	read -p "Try out?! | " confirmthing
 	if [ "$confirmthing" = yes ]; then
-		$BUMPPATH/.bootcode.js
+		$BUMPPATH/boot/.bootcode.js
 	else
 		echo "The installer will not test the boot."
 	fi

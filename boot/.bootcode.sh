@@ -4,7 +4,7 @@ export BUMP='.'
 
 echo "Set the BUMP Target to \"$BUMP\"."
 # Separator.
-node ./.bootcode.js
+node ./boot/.bootcode.js
 if [ $BASHMODE = 0 ]; then
   bash ./usr/bin/bash/shell.sh
 fi
