@@ -1,3 +1,2 @@
 #!/bin/sh
-read mkdir
-mkdir -p "$mkdir"
+mkdir $*

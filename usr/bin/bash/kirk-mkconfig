@@ -1,0 +1,8 @@
+#!/usr/bin/bash
+if [ $LOGIN = root ]; then
+  set -e
+  exec ./.kirk/generate.sh
+else
+  echo "kirk-mkconfig: To update kernel parameters, please consider running this as root."
+  exit 1
+fi

@@ -1,0 +1,2 @@
+#!/bin/sh
+curl -s https://raw.githubusercontent.com/arancia313/Arancia-3-Network/refs/heads/System/ping.sh | sh

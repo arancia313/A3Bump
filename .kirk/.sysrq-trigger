@@ -1,0 +1,6 @@
+#!/usr/bin/bash
+clear
+echo "KERNEL PANIC!"
+echo "Please reboot your computer."
+echo "Cause: $PANICCAUSE"
+while true; do sleep 1; done
