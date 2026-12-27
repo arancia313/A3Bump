@@ -17,15 +17,16 @@ chmod 777 ./usr/bin/bash/.
     clear
   fi
   if [ "$userInput" = settings ]; then
-    cd ./usr/bin/bash
-    nano ../../../set.json
-    cd ../../..
+    nano ./set.json
   fi
   if [ "$userInput" = whoami ]; then
     ./bin/bash/$userInput
   fi
   if [ "$userInput" = nano ]; then
     nano
+  fi
+  if [ "$userInput" = a3n-test ]; then
+    ./bin/sh/a3n-test
   fi
   if [ "$userInput" = kirk-install ]; then
     bash ./usr/bin/bash/kirk-install.sh
@@ -76,6 +77,9 @@ while true; do
   fi
   if [ "$userInput" = whoami ]; then
     ./bin/bash/$userInput
+  fi
+  if [ "$userInput" = a3n-test ]; then
+    ./bin/sh/a3n-test
   fi
   if [ "$userInput" = sck ]; then
     cat $BUMP/.dir.txt
