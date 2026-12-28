@@ -1,0 +1,19 @@
+{
+  "targets": {
+    "halt.target":"System Halt.",
+    "suspend.target":"System Suspend.",
+    "poweroff.target":"System Power Off.",
+    "reboot.target":"System Reboot.",
+    "directories.target":"Directories on '/'.",
+    "md.target":"MD Devices.",
+    "mountpoints.target":"Mountpoints of all filesystems mentioned in /etc/fstab."
+  },
+  "services": {
+    "ufw.service":"Uncomplicated Firewall.",
+    "kirk.service":"Kirk Kernel.",
+    "fastplay.record":"Record successful boot for FastPlay.",
+    "a3n.service":"Arancia 3 Network.",
+    "rsh.service":"Remote Shell.",
+    "snapd":"Wait until snapd is fully seeded."
+  }
+}

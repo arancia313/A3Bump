@@ -1,4 +1,6 @@
 #!/usr/bin/bash
+sleep 1
+clear
 read -p "$HOSTNAME Login: " login
 export LOGIN="$login"
 if [ $LOGIN = root ]; then

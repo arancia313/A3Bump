@@ -1,5 +1,7 @@
 #!bin/sh
-read -p "Login: " login
+sleep 1
+clear
+read -p "$HOSTNAME Login: " login
 export LOGIN="$login"
 node ./home/$LOGIN/.usrexec.js
 echo "Entering simple mode, Access to root is disabled here."
