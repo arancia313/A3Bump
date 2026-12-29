@@ -1,0 +1,5 @@
+{
+  "name":"ufw",
+  "name-complete":"Uncomplicated firewall",
+  "ufw":true
+}
