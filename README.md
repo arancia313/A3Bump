@@ -46,7 +46,9 @@ Go on your Bump installation path with `cd` and execute:
 ```sh
 ./apci
 ```
-There will be a confirm on the prompt. Type strictly `yes` on the prompt, and `apci` will start the bootcode, wich will boot the kernel (`kirk`) and Bump.
+There will be a confirm on the prompt. Type strictly `yes` on the prompt, and `apci` will start the bootcode, which will boot the kernel (`kirk`) and Bump.
+
+>NOTE: There's now a thing called ISOLINUX. If you want to try Bump, you can use either `./apci` or `./isolinux --apci`. Using ISOLINUX is the faster method, because you no longer need to execute files manually, but you have options to boot them on a single bootfile (`./isolinux`). `./isolinux --apci` for booting Bump, `./isolinux --install` to install Bump without booting, or `./isolinux --oem-install` for installing in OEM Mode.
 
 ## Bump's behaviour
 ### What happens when you boot up Bump?

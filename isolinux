@@ -1,0 +1,26 @@
+#!/usr/bin/bash
+# An extremely easy way to make arguments.
+if [ "$*" = "--apci" ]; then
+  ./apci
+fi
+
+if [ "$*" = "--install" ]; then
+  ./install.sh
+fi
+
+if [ "$*" = "--oem-install" ]; then
+  ./oem.sh
+fi
+
+if [ "$*" = "" ]; then
+cat <<- EOF
+-| Arancia 3 Bump ISOLINUX Launcher |-
+-|----------------------------------|-
+  Usage: ./isolinux ["option"]
+  ---------------------------------------------------------------------
+  --apci        | Starts Bump in CD-RWM Mode.
+  --install     | Starts the installer without loading up Kirk.
+  --oem-install | Starts the OEM installer (this is for manufacturers).
+  ---------------------------------------------------------------------
+EOF
+fi

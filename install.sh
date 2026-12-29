@@ -26,6 +26,14 @@ steps
 	echo "User ID: $USRID."
 	# This will be the confirm.
 	echo "Do you want to continue with the installation?! This will make changes to YOUR DISK. DO NOT, AT ALL TIMES, CANCELL THE INSTALLATION, or else several data will be left. You will NOT be able to undo these changes. "
+	# EPILOGUE
+	cat <<- epilogue
+	----------------------------------------------
+	epilogue:
+	The installation will take place at $BUMPPATH.
+	The first user will be $BUMPUSRNAME.
+	----------------------------------------------
+	epilogue
 	read -p "Continue? | " confirm
 	if [ "$confirm" = yes ]; then
 	# Installation progress.
