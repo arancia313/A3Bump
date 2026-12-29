@@ -1,0 +1,10 @@
+#!/usr/bin/bash
+if [ $LOGIN = root ]; then
+  clear && while true; do sleep 1; done
+else
+cat << EOF
+-| Only root can bashlock. |-
+-| Access denied.          |-
+EOF
+exit 1
+fi
