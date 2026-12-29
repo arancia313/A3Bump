@@ -2,12 +2,15 @@
 clear
 read -p "Install? | " userInput
 if [ "$userInput" = yes ]; then
-	echo "Welcome to the Bump installation."
-	echo "Steps:"
-	echo "1. Installation Path"
-	echo "2. User creation"
-	echo "3. Epilogue"
-	echo "4. Terminate"
+# Using cat instead of the nasty echo thing.
+cat << steps
+Welcome to the Bump installation.
+Steps:
+1. Installation Path
+2. User creation
+3. Epilogue
+4. Terminate
+steps
 	# 1. Installation path.
 	echo "Start by inserting your installation path right here, make sure it exists. Do not set / as the installation path, because the installer will recursively remove the path and then recreate the path."
 	read -p "Installation path > " path
