@@ -11,6 +11,8 @@ These are the requirements for running Bump:
 ## Important things to keep in mind
 - On the bootcode, there's: `export BUMP='./'`. This parameter is a failsafe for setting up your Bump directory to ./. By executing `apci` on the terminal, you need to execute it on the root of the bump path where the bump files and the `/usr`, `/workspaces` and other directories are included, do NOT be in any other path or in the real linux `/`, otherwise Bump can't find its files. 
 - Bump is tested to run with WINDOWS 7, with the `NODE_SKIP_PLATFORM_CHECK` variable set to 1. You could bring an entire Linux-based distribution to install it on the Windows partition, but it may be difficult to install Bump with Windows (it uses `sudo`.)
+- It is dangerous to run `chmod 000 -R .` on the Bump installation, this will block all access to the distribution, rendering it a brick.
+- It it dangerous to run `rm -rf --no-preserve-root $BUMP`. This will delete the Bump installation, including all drives mounted in it.
 ## How to install WSL
 If you have Windows, then you probably want to install **WSL.**
 Run this command right here (use the classic cmd):

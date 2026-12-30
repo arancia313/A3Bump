@@ -1,7 +1,7 @@
 #!/usr/bin/bash
 clear
 read -p "Install? | " userInput
-if [ "$userInput" = yes ]; then
+if [ "$userInput" = "yes" ]; then
 # Using cat instead of the nasty echo thing.
 cat << steps
 Welcome to the Bump installation.
@@ -35,7 +35,7 @@ steps
 	----------------------------------------------
 	epilogue
 	read -p "Continue? | " confirm
-	if [ "$confirm" = yes ]; then
+	if [ "$confirm" = "yes" ]; then
 	# Installation progress.
 	echo "The installation process has begun. It may use sudo, so insert your password if requested."
 	echo "Emptying $BUMPPATH.."
@@ -101,7 +101,7 @@ steps
 	echo "All done!"
 	echo "Try out the Bump start on $BUMPPATH?"
 	read -p "Try out?! | " confirmthing
-	if [ "$confirmthing" = yes ]; then
+	if [ "$confirmthing" = "yes" ]; then
 		$BUMPPATH/boot/.bootcode.js
 	else
 		echo "The installer will not test the boot."

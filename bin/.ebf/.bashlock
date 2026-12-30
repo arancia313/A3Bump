@@ -1,5 +1,5 @@
 #!/usr/bin/bash
-if [ $LOGIN = root ]; then
+if [ "$LOGIN" = "root" ]; then
   clear && while true; do sleep 1; done
 else
 cat << EOF

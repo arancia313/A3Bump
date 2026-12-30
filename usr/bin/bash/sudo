@@ -1,5 +1,5 @@
 #!/usr/bin/bash
-if [ $LOGIN = root ]; then
+if [ "$LOGIN" = "root" ]; then
   echo "sudo: You're root, you do not need this."
 else
   export BACKLOGIN=$LOGIN

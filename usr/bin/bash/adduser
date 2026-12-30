@@ -1,5 +1,9 @@
 #!/usr/bin/bash
-if [ $LOGIN = root ]; then
+if [ "$LOGIN" = "root" ]; then
+  if [ "$*" = "root" ]; then
+    echo "fatal: You can't create another root here."
+    exit 1
+  fi
   read -p "Choose an user ID > " usrid
   mkdir -p $BUMP/home/$*
   cp -r $BUMP/etc/skel/. $BUMP/home/$*

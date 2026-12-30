@@ -1,5 +1,5 @@
 #!/usr/bin/bash
-if [ $LOGIN = root ]; then
+if [ "$LOGIN" = "root" ]; then
   set -e
   exec ./.kirk/generate.sh $*
 else

@@ -3,7 +3,7 @@ sleep 1
 clear
 read -p "$HOSTNAME Login: " login
 export LOGIN="$login"
-if [ $LOGIN = root ]; then
+if [ "$LOGIN" = "root" ]; then
 # Execute scripts for root user.
   chmod 755 ./root/
   node ./root/.usrexec.js

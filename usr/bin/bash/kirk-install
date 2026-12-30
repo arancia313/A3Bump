@@ -1,4 +1,4 @@
-if [ $LOGIN = root ]; then
+if [ "$LOGIN" = "root" ]; then
   #!/usr/bin/bash
   echo "Installing for $USER platform."
   sudo echo "{\"user\":\"$USER\",\"kirk\":1}" > $HOME/.prone.json

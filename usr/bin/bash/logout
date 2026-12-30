@@ -1,0 +1,3 @@
+#!/usr/bin/bash
+echo "logout"
+exec ./usr/bin/bash/shell.sh

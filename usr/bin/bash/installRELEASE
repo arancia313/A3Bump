@@ -1,5 +1,5 @@
 #!/usr/bin/bash
-if [ $LOGIN = root ]; then
+if [ "$LOGIN" = "root" ]; then
   read -p "Type the package to install: " installinput
   exec $BUMP/etc/install-RELEASE/$installinput
 else
