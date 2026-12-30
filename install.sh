@@ -95,6 +95,7 @@ steps
 	sudo echo "You are operating on the Bump session." > $BUMPPATH/.dir.txt
 	sudo echo "{\"name\":\"$BUMPUSRNAME\",\"default\":0,\"timeout\":0}" > $BUMPPATH/home/$BUMPUSRNAME/.profile.json
 	echo "name: $BUMPUSRNAME, id: $USRID, group: $BUMPUSRNAME" > $BUMPPATH/usr/local/.users-database/.$BUMPUSRNAME.txt
+	echo "" >> $BUMPPATH/usr/local/.users-database/.$BUMPUSRNAME.txt
 	echo "Installing Kirk on /home/$BUMPUSRNAME for $BUMPUSRNAME platform."
 	echo '{"kirk":1,"host":"bump","kirkpath":"$BUMP/.kirk"}' > $BUMPPATH/home/$BUMPUSRNAME/.prone.json
 	echo "All done!"

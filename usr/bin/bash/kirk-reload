@@ -1,0 +1,7 @@
+#!/usr/bin/bash
+if [ "$LOGIN" = "root" ]; then
+  node $BUMP/.kirk/.exec.js
+else
+  echo "kirk-reload: You must run this as root."
+  exit 1
+fi

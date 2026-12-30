@@ -1,0 +1,2 @@
+#!/usr/bin/bash
+cat $BUMP/usr/local/.users-database/.$LOGIN.txt

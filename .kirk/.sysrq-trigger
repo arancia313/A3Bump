@@ -1,6 +1,8 @@
 #!/usr/bin/bash
 clear
-echo "KERNEL PANIC!"
-echo "Please reboot your computer."
-echo "Cause: $PANICCAUSE"
+cat << panic
+KERNEL PANIC!
+Please reboot your computer.
+Cause: $PANICCAUSE
+panic
 while true; do sleep 1; done

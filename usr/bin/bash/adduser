@@ -5,6 +5,7 @@ if [ $LOGIN = root ]; then
   cp -r $BUMP/etc/skel/. $BUMP/home/$*
   echo "{\"name\":\"$*\",\"default\":0,\"timeout\":0}" > $BUMP/home/$*/.profile.json
   echo "name: $*, id: $usrid, group: $*" > $BUMP/usr/local/.users-database/.$*.txt
+  echo "" >> $BUMP/usr/local/.users-database/.$*.txt
   echo "Created user $*."
 else
   echo "fatal: Only root may add a user or group to the system."
