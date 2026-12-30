@@ -1,0 +1,50 @@
+#!/usr/bin/bash
+# Exporting root directories environment variables.
+export \
+  KIRK=0755 \
+  BIN=0755 \
+  BOOT=0755 \
+  DEV=0755 \
+  ETC=0755 \
+  HOME=0755 \
+  LIB=0755 \
+  LIB64=0755 \
+  MEDIA=0755 \
+  MNT=0755 \
+  OPT=0755 \
+  PROC=0755 \
+  ROOT=0755 \
+  RUN=0755 \
+  SBIN=0755 \
+  SNAP=0755 \
+  SRV=0755 \
+  SYS=0755 \
+  TMP=0755 \
+  USR=0755 \
+  VAR=0755 \
+  WORKSPACES=0755
+echo \
+  "DO NOT EDIT THE DIRECTORIES EXPORTS." \
+  "The exports are:" \
+  $KIRK \
+  $BIN \
+  $BOOT \
+  $DEV \
+  $ETC \
+  $HOME \
+  $LIB \
+  $LIB64 \
+  $MEDIA \
+  $MNT \
+  $OPT \
+  $PROC \
+  $ROOT \
+  $RUN \
+  $SBIN \
+  $SNAP \
+  $SRV \
+  $SYS \
+  $TMP \
+  $USR \
+  $VAR \
+  $WORKSPACES
