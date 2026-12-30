@@ -117,5 +117,6 @@ if ! shopt -oq posix; then
 fi
 
 # Custom integrated EXPORTS.
-export SKGCC=./root/A3/sk-gcc
-export PATH=$PATH:$SKGCC/bin
+export \
+    SKGCC="$BUMP/etc/sk-gcc" \
+    PATH="$PATH:$SKGCC/bin"

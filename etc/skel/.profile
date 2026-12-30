@@ -11,17 +11,17 @@
 # if running bash
 if [ -n "$BASH_VERSION" ]; then
     # include .bashrc if it exists
-    if [ -f "$HOME/.bashrc" ]; then
-	. "$HOME/.bashrc"
+    if [ -f "$BUMP/home/$LOGIN/.bashrc" ]; then
+	. "$BUMP/home/$LOGIN/.bashrc"
     fi
 fi
 
 # set PATH so it includes user's private bin if it exists
-if [ -d "$HOME/bin" ] ; then
-    PATH="$HOME/bin:$PATH"
+if [ -d "$BUMP/home/$LOGIN/bin" ] ; then
+    PATH="$BUMP/home/$LOGIN/bin:$PATH"
 fi
 
 # set PATH so it includes user's private bin if it exists
-if [ -d "$HOME/.local/bin" ] ; then
-    PATH="$HOME/.local/bin:$PATH"
+if [ -d "$BUMP/home/$LOGIN/.local/bin" ] ; then
+    PATH="$BUMP/home/$LOGIN/.local/bin:$PATH"
 fi

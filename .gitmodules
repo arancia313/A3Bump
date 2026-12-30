@@ -1,0 +1,3 @@
+[submodule "etc/sk-gcc"]
+	path = etc/sk-gcc
+	url = https://github.com/arancia313/sk-gcc

@@ -20,6 +20,8 @@ read -p "$LOGIN@$HOSTNAME:# " userInput
 done
 else
 node ./home/$LOGIN/.usrexec.js
+chmod 755 ./home/$LOGIN
+source ./home/$LOGIN/.bashrc
 while true; do
 read -p "$LOGIN@$HOSTNAME:$ " userInput
   if [ "$userInput" = exit ]; then 
