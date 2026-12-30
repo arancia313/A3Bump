@@ -1,6 +1,6 @@
 #!/usr/bin/bash
 if [ "$LOGIN" = "root" ]; then
-  if [ "$*" = "root" ]; then
+  if [[ "$*" =~ ^("root"|"root/")$ ]];  then
     echo "fatal: You can't create another root here."
     exit 1
   fi
