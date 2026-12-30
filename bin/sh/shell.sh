@@ -1,5 +1,5 @@
 #!bin/sh
-sleep 1
+paplay $BUMP/usr/share/sounds/serve_message.mp3
 clear
 read -p "$HOSTNAME Login: " login
 export LOGIN="$login"

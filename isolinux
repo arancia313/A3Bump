@@ -1,26 +1,41 @@
 #!/usr/bin/bash
 # An extremely easy way to make arguments.
+
+# Starts Bump without making any changes to the system (run ./isolinux --install-packages first to install packages).
 if [ "$*" = "--apci" ]; then
   ./apci
 fi
 
+# Starts the traditional installer.
 if [ "$*" = "--install" ]; then
   ./install.sh
 fi
 
+# Starts the OEM installer.
 if [ "$*" = "--oem-install" ]; then
   ./oem.sh
 fi
 
+# Installs the required packages on the system if you don't have them yet.
+# They are installed because Bump uses those.
+if [ "$*" = "--install-packages" ]; then
+	sudo apt install \
+		pulseaudio-utils \
+		nodejs \
+		npm
+fi
+
+# You have no options, then you get some help here.
 if [ "$*" = "" ]; then
 cat <<- EOF
 -| Arancia 3 Bump ISOLINUX Launcher |-
 -|----------------------------------|-
   Usage: ./isolinux ["option"]
-  ---------------------------------------------------------------------
-  --apci        | Starts Bump in CD-RWM Mode.
-  --install     | Starts the installer without loading up Kirk.
-  --oem-install | Starts the OEM installer (this is for manufacturers).
-  ---------------------------------------------------------------------
+  -----------------------------------------------------------------------------------------
+  --apci             | Starts Bump in CD-RWM Mode.
+  --install          | Starts the installer without loading up Kirk.
+  --oem-install      | Starts the OEM installer (this is for manufacturers).
+  --install-packages | Installs the required packages in order for A3Bump to work properly.
+  -----------------------------------------------------------------------------------------
 EOF
 fi

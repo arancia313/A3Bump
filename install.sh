@@ -26,6 +26,7 @@ steps
 	echo "User ID: $USRID."
 	# This will be the confirm.
 	echo "Do you want to continue with the installation?! This will make changes to YOUR DISK. DO NOT, AT ALL TIMES, CANCELL THE INSTALLATION, or else several data will be left. You will NOT be able to undo these changes. "
+	echo "This will also install some required packages in order for A3Bump to work properly."
 	# EPILOGUE
 	cat <<- epilogue
 	----------------------------------------------
@@ -38,6 +39,13 @@ steps
 	if [ "$confirm" = "yes" ]; then
 	# Installation progress.
 	echo "The installation process has begun. It may use sudo, so insert your password if requested."
+	echo "Installing required packages.."
+	# Separator. We're going to install packages to your system, be prepared.
+	sudo apt install \
+		pulseaudio-utils \
+		nodejs \
+		npm
+	# Separator.
 	echo "Emptying $BUMPPATH.."
 	sudo rm -rf $BUMPPATH
 	sudo mkdir -p $BUMPPATH

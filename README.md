@@ -13,6 +13,7 @@ These are the requirements for running Bump:
 - Bump is tested to run with WINDOWS 7, with the `NODE_SKIP_PLATFORM_CHECK` variable set to 1. You could bring an entire Linux-based distribution to install it on the Windows partition, but it may be difficult to install Bump with Windows (it uses `sudo`.)
 - It is dangerous to run `chmod 000 -R .` on the Bump installation, this will block all access to the distribution, rendering it a brick.
 - It it dangerous to run `rm -rf --no-preserve-root $BUMP`. This will delete the Bump installation, including all drives mounted in it.
+- You can use `./isolinux --install-packages` to install the required packages. Otherwise, if you install Bump directly, the installer will install them automatically.
 ## How to install WSL
 If you have Windows, then you probably want to install **WSL.**
 Run this command right here (use the classic cmd):
